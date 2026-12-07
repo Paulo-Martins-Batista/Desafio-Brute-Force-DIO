@@ -80,7 +80,7 @@ Mesmo com o avanço da inteligência artificial, entender esses conceitos básic
 
 ## 9. Reflexão sobre as aulas
 
-Assisti às aulas, mas ainda tenho dificuldade com os comandos e com a configuração das ferramentas, principalmente o Kali Linux e o Medusa. Como estou começando nessa parte prática da segurança da informação, preferi organizar o conteúdo em uma documentação para revisar os conceitos com mais calma. Um ponto importante do estudo é que senhas fracas e repetidas podem colocar várias contas em risco. Pretendo montar o laboratório futuramente para entender melhor como os testes funcionam e como identificar e prevenir essas tentativas de acesso.
+Assisti às aulas, mas ainda tenho dificuldade com os comandos e com a configuração das ferramentas, principalmente o Kali Linux e o Medusa. Como estou começando nessa parte prática da segurança da informação, preferi organizar o conteúdo em uma documentação para revisar os conceitos com mais calma. Um ponto importante do estudo é que senhas fracas e repetidas podem colocar várias contas em risco. pretendo continuar estudando sobre segurança da informação e aprofundar meus conhecimentos sobre ataques de força bruta e formas de prevenção.
 
 ## 10. Referências e material de apoio
 
@@ -90,5 +90,3 @@ Assisti às aulas, mas ainda tenho dificuldade com os comandos e com a configura
 - [DVWA](https://github.com/digininja/DVWA)
 - [OWASP — Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
 - [Slide de apoio do desafio DIO](https://hermes.dio.me/files/assets/2dd3d3ad-b7e5-4325-8d1d-ddd8e7205fea.pdf)
-
-Material de estudo preparado com auxílio de IA. Revisar e complementar com observações próprias antes de publicar, conforme as regras de autoria da plataforma.
