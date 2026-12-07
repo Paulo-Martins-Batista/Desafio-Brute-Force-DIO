@@ -1,0 +1,11 @@
+Sem controles
+Evento 1: negado
+Evento 2: negado
+Evento 3: negado
+Evento 4: acesso concedido no modelo fictício
+Com controles
+Evento 1: negado
+Evento 2: negado
+Evento 3: negado
+Evento 4: limite de tentativas atingido
+Teste adicional: senha validada sem segundo fator -> acesso negado pelo MFA (modelo).
